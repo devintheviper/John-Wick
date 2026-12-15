@@ -1,0 +1,13 @@
+; Engine configuration file.
+; Exported with Godot 4.5.1 (.NET) for Slay the Spire 2 (v0.111.1+ / v0.115.0 Beta)
+
+config_version=5
+
+[application]
+
+config/name="NeoMatrixMod"
+config/features=PackedStringArray("4.5", "C#", "Forward Plus")
+
+[dotnet]
+
+project/assembly_name="NeoMatrixMod"
