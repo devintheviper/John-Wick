@@ -1,8 +1,0 @@
-{
-  "NEOMATRIXMOD-BULLET_TIME_POWER.title": "Bullet Time",
-  "NEOMATRIXMOD-BULLET_TIME_POWER.description": "Whenever you play a 0-cost card or an Attack, gain {Amount} Block.",
-  "NEOMATRIXMOD-SEE_THE_CODE_POWER.title": "See the Code",
-  "NEOMATRIXMOD-SEE_THE_CODE_POWER.description": "At the start of your turn, draw {Amount} additional card.",
-  "NEOMATRIXMOD-THE_ONE_POWER.title": "The One",
-  "NEOMATRIXMOD-THE_ONE_POWER.description": "At the start of your turn, gain {Amount} Strength and {Amount} Dexterity."
-}
